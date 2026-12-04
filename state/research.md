@@ -1,19 +1,19 @@
-# V5 Araştırma Raporu — 30.11.2026 11:54 UTC
+# V5 Araştırma Raporu — 04.12.2026 03:20 UTC
 
-40 coin · değerlendirme 01.09.2026'dan bugüne (90 gün) · eğitim/TEST ayrımı 03.11.2026
+40 coin · değerlendirme 05.09.2026'dan bugüne (90 gün) · eğitim/TEST ayrımı 07.11.2026
 
 ## 1. Mevcut model: kaldıraçlı işlem sonuçları (tüm dönem)
 
 | Periyot | Kaldıraç | İşlem | Kazanma | Ort. ROE | PF | Ort. R | Likidasyon | 100$ marjla net | Maks. DD |
 |---|---|---|---|---|---|---|---|---|---|
-| 15m | 5x | 29149 | %50.2 | %-0.41 | 0.87 | 0.017 | 0 | -11924.0$ | 13328.0$ |
-| 15m | 10x | 29158 | %50.2 | %-0.84 | 0.86 | 0.017 | 13 | -24433.0$ | 27156.0$ |
-| 30m | 5x | 14377 | %50.3 | %-0.43 | 0.9 | 0.016 | 1 | -6213.0$ | 7536.0$ |
-| 30m | 10x | 14385 | %50.3 | %-0.88 | 0.9 | 0.016 | 20 | -12720.0$ | 14995.0$ |
-| 1h | 5x | 7103 | %50.2 | %-0.29 | 0.95 | 0.024 | 0 | -2071.0$ | 4076.0$ |
-| 1h | 10x | 7118 | %50.2 | %-0.62 | 0.95 | 0.024 | 25 | -4384.0$ | 8391.0$ |
-| 4h | 5x | 1855 | %53.4 | %1.97 | 1.18 | 0.094 | 1 | 3645.0$ | 1336.0$ |
-| 4h | 10x | 1858 | %53.2 | %4.01 | 1.18 | 0.095 | 22 | 7456.0$ | 2683.0$ |
+| 15m | 5x | 28880 | %50.3 | %-0.43 | 0.86 | 0.015 | 0 | -12377.0$ | 12848.0$ |
+| 15m | 10x | 28884 | %50.3 | %-0.86 | 0.85 | 0.015 | 4 | -24892.0$ | 25835.0$ |
+| 30m | 5x | 14145 | %50.4 | %-0.41 | 0.9 | 0.016 | 0 | -5830.0$ | 7125.0$ |
+| 30m | 10x | 14150 | %50.3 | %-0.84 | 0.9 | 0.016 | 7 | -11939.0$ | 14300.0$ |
+| 1h | 5x | 6991 | %50.6 | %-0.25 | 0.96 | 0.026 | 0 | -1765.0$ | 3968.0$ |
+| 1h | 10x | 7003 | %50.5 | %-0.58 | 0.95 | 0.025 | 11 | -4092.0$ | 8361.0$ |
+| 4h | 5x | 1801 | %53.4 | %1.26 | 1.12 | 0.082 | 2 | 2277.0$ | 2708.0$ |
+| 4h | 10x | 1803 | %53.3 | %2.69 | 1.12 | 0.083 | 14 | 4856.0$ | 5372.0$ |
 
 PF = kâr faktörü (toplam kazanç / toplam kayıp, 1 üstü kârlı). R = risk birimi (stop mesafesi).
 
@@ -23,222 +23,231 @@ PF = kâr faktörü (toplam kazanç / toplam kayıp, 1 üstü kârlı). R = risk
 
 | Bileşen | IC | İsabet | ↑ dediğinde yükseldi | ↓ dediğinde düştü | İşlemde aynı yöndeyken kazanma | Ters yöndeyken kazanma |
 |---|---|---|---|---|---|---|
-| Trend | -0.046 | %48.6 | %40.4 | %53.2 | %51.7 (6708) | %59.0 (478) |
-| Momentum | -0.042 | %46.4 | %41.5 | %51.8 | %51.9 (5730) | %52.7 (863) |
-| Open Interest | -0.023 | %47.1 | %46.2 | %49.2 | %55.9 (2642) | %46.5 (383) |
-| Hacim | -0.039 | %48.2 | %43.1 | %51.0 | %53.2 (4741) | %51.0 (657) |
-| Funding+L/S | -0.031 | %44.2 | %43.5 | %55.2 | %47.7 (2505) | %55.4 (3133) |
-| FVG+Likidite avı | 0.001 | %51.0 | %47.4 | %55.6 | %52.0 (3168) | %52.3 (2562) |
-| VWAP | -0.01 | %49.4 | %42.2 | %54.2 | %52.1 (7282) | %49.0 (449) |
+| Trend | -0.047 | %48.8 | %39.7 | %53.7 | %52.1 (6527) | %55.1 (434) |
+| Momentum | -0.049 | %46.3 | %40.6 | %52.4 | %51.4 (5452) | %56.7 (863) |
+| Open Interest | -0.032 | %46.2 | %46.2 | %46.2 | %54.0 (2217) | %52.2 (337) |
+| Hacim | -0.041 | %48.3 | %42.3 | %51.3 | %52.9 (4509) | %49.7 (602) |
+| Funding+L/S | -0.008 | %47.1 | %47.1 | %45.7 | %49.2 (1379) | %55.9 (1979) |
+| FVG+Likidite avı | 0.006 | %51.6 | %46.7 | %57.9 | %52.2 (3024) | %53.1 (2455) |
+| VWAP | -0.011 | %49.6 | %41.8 | %54.9 | %52.5 (7030) | %46.8 (412) |
 
-Ham göstergeler (IC, büyükten küçüğe): Bollinger sıkışma -0.061, Z-Score -0.052, Üst periyot trendi -0.050, EMA dizilimi -0.048, RSI -0.046, MACD yönü -0.042, Fiyat>EMA200 -0.041, OBV yönü -0.030, OI rejimi +0.026, Top trader L/S -0.022
+Ham göstergeler (IC, büyükten küçüğe): Bollinger sıkışma -0.080, Z-Score -0.061, RSI -0.060, MACD yönü -0.046, Üst periyot trendi -0.045, EMA dizilimi -0.044, Fiyat>EMA200 -0.044, Funding -0.043, OI rejimi +0.041, OBV yönü -0.031
 
 ### 30m
 
 | Bileşen | IC | İsabet | ↑ dediğinde yükseldi | ↓ dediğinde düştü | İşlemde aynı yöndeyken kazanma | Ters yöndeyken kazanma |
 |---|---|---|---|---|---|---|
-| Trend | -0.042 | %50.7 | %40.6 | %55.0 | %48.4 (3275) | %56.6 (355) |
-| Momentum | -0.024 | %47.4 | %40.8 | %54.2 | %50.4 (3013) | %49.0 (308) |
-| Open Interest | -0.028 | %46.6 | %46.0 | %47.6 | %47.9 (1885) | %45.8 (240) |
-| Hacim | -0.06 | %47.2 | %39.9 | %50.3 | %49.0 (2410) | %48.8 (207) |
-| Funding+L/S | -0.033 | %43.9 | %43.1 | %55.4 | %45.7 (1174) | %51.1 (1681) |
-| FVG+Likidite avı | -0.006 | %49.4 | %45.3 | %55.0 | %49.4 (1470) | %51.9 (1373) |
-| VWAP | -0.001 | %50.5 | %41.9 | %56.2 | %49.6 (3530) | %45.7 (175) |
+| Trend | -0.036 | %51.1 | %39.5 | %56.0 | %48.7 (3149) | %56.4 (291) |
+| Momentum | -0.04 | %46.7 | %39.5 | %54.0 | %49.9 (2887) | %51.0 (290) |
+| Open Interest | -0.039 | %45.5 | %46.2 | %44.3 | %47.7 (1618) | %40.3 (206) |
+| Hacim | -0.071 | %47.3 | %39.1 | %50.3 | %48.6 (2304) | %50.3 (185) |
+| Funding+L/S | -0.011 | %47.1 | %47.2 | %45.6 | %45.1 (643) | %50.8 (1040) |
+| FVG+Likidite avı | 0.005 | %50.2 | %46.0 | %56.2 | %49.5 (1405) | %52.1 (1331) |
+| VWAP | -0.004 | %50.6 | %41.2 | %56.8 | %49.8 (3385) | %41.0 (166) |
 
-Ham göstergeler (IC, büyükten küçüğe): Bollinger sıkışma -0.052, EMA dizilimi -0.051, Fiyat>EMA200 -0.049, Üst periyot trendi -0.045, OBV yönü -0.039, RVOL +0.037, OI rejimi +0.037, RSI -0.035, Z-Score -0.035, Taker alım -0.031
+Ham göstergeler (IC, büyükten küçüğe): Bollinger sıkışma -0.059, Z-Score -0.057, Funding -0.054, RVOL +0.053, OBV yönü -0.051, RSI -0.050, OI rejimi +0.049, Fiyat>EMA200 -0.048, MACD yönü -0.044, EMA dizilimi -0.043
 
 ### 1h
 
 | Bileşen | IC | İsabet | ↑ dediğinde yükseldi | ↓ dediğinde düştü | İşlemde aynı yöndeyken kazanma | Ters yöndeyken kazanma |
 |---|---|---|---|---|---|---|
-| Trend | -0.085 | %51.6 | %35.5 | %55.9 | %48.6 (1594) | %56.5 (237) |
-| Momentum | -0.023 | %48.0 | %39.9 | %56.2 | %51.5 (1558) | %50.0 (108) |
-| Open Interest | -0.049 | %44.6 | %38.4 | %52.2 | %48.7 (1239) | %57.4 (136) |
-| Hacim | -0.078 | %46.6 | %30.2 | %51.6 | %45.5 (1159) | %48.3 (60) |
-| Funding+L/S | -0.038 | %42.8 | %42.0 | %54.9 | %42.7 (581) | %54.2 (818) |
-| FVG+Likidite avı | 0.026 | %51.0 | %43.1 | %63.8 | %50.5 (717) | %48.6 (747) |
-| VWAP | -0.008 | %50.1 | %38.6 | %57.3 | %49.8 (1620) | %54.1 (133) |
+| Trend | -0.068 | %52.4 | %32.3 | %57.7 | %48.6 (1509) | %61.1 (185) |
+| Momentum | -0.04 | %47.8 | %38.0 | %57.1 | %51.2 (1430) | %56.2 (105) |
+| Open Interest | -0.057 | %43.1 | %36.0 | %52.5 | %47.4 (1120) | %54.9 (102) |
+| Hacim | -0.068 | %49.1 | %28.3 | %54.5 | %46.4 (1087) | %50.0 (66) |
+| Funding+L/S | -0.027 | %43.4 | %43.1 | %65.6 | %42.4 (278) | %54.0 (552) |
+| FVG+Likidite avı | 0.049 | %50.8 | %42.1 | %64.7 | %50.4 (649) | %49.3 (702) |
+| VWAP | 0.003 | %50.9 | %37.2 | %59.8 | %50.0 (1526) | %51.1 (131) |
 
-Ham göstergeler (IC, büyükten küçüğe): Üst periyot trendi -0.092, EMA dizilimi -0.076, Taker alım -0.062, RSI -0.061, Fiyat>EMA200 -0.059, RVOL +0.055, Bollinger sıkışma +0.053, OI değişimi -0.047, Z-Score -0.046, OBV yönü -0.045
+Ham göstergeler (IC, büyükten küçüğe): Bollinger sıkışma +0.102, Üst periyot trendi -0.076, RVOL +0.070, Funding -0.067, Fiyat>EMA200 -0.062, Z-Score -0.060, EMA dizilimi -0.060, OI değişimi -0.059, Taker alım -0.056, RSI -0.047
 
 ### 4h
 
 | Bileşen | IC | İsabet | ↑ dediğinde yükseldi | ↓ dediğinde düştü | İşlemde aynı yöndeyken kazanma | Ters yöndeyken kazanma |
 |---|---|---|---|---|---|---|
-| Trend | -0.07 | %57.9 | %42.3 | %59.0 | %61.4 (412) | %34.4 (61) |
-| Momentum | -0.092 | %45.5 | %37.5 | %52.9 | %59.1 (364) | %61.9 (21) |
-| Open Interest | -0.059 | %48.1 | %38.4 | %54.8 | %55.6 (356) | %55.6 (54) |
-| Hacim | -0.164 | %45.7 | %24.1 | %49.0 | %58.2 (261) | %64.3 (28) |
-| Funding+L/S | -0.027 | %41.1 | %40.0 | %57.8 | %41.2 (97) | %64.1 (223) |
-| FVG+Likidite avı | 0.08 | %55.4 | %49.5 | %72.5 | %61.5 (213) | %54.1 (148) |
-| VWAP | -0.175 | %46.0 | %26.5 | %52.7 | %52.9 (374) | %76.5 (34) |
+| Trend | -0.098 | %59.2 | %28.7 | %60.0 | %62.5 (384) | %26.6 (64) |
+| Momentum | -0.108 | %44.7 | %34.7 | %53.6 | %56.7 (328) | %63.0 (27) |
+| Open Interest | -0.044 | %48.5 | %35.7 | %57.4 | %54.3 (326) | %55.3 (47) |
+| Hacim | -0.181 | %47.3 | %14.6 | %49.8 | %58.2 (251) | %64.5 (31) |
+| Funding+L/S | -0.002 | %45.8 | %45.4 | %- | %28.2 (39) | %59.6 (151) |
+| FVG+Likidite avı | 0.05 | %52.3 | %43.6 | %78.6 | %57.8 (206) | %54.7 (139) |
+| VWAP | -0.172 | %45.6 | %22.3 | %53.7 | %50.9 (334) | %82.5 (40) |
 
-Ham göstergeler (IC, büyükten küçüğe): Z-Score -0.156, MACD yönü -0.154, RSI -0.148, VWAP üstü/altı -0.142, Likidite avı +0.111, OBV yönü -0.105, Bollinger sıkışma -0.077, Taker alım -0.070, Top trader L/S -0.056, OI değişimi -0.055
+Ham göstergeler (IC, büyükten küçüğe): MACD yönü -0.171, VWAP üstü/altı -0.145, Z-Score -0.143, OBV yönü -0.143, Funding -0.136, RSI -0.119, Üst periyot trendi -0.075, Likidite avı +0.063, Fiyat>EMA200 -0.060, Top trader L/S -0.056
 
 ## 3. Öğrenme: yeni ağırlıklar (eğitimde bulundu, TEST'te sınandı)
 
 | Periyot | Yöntem | Eşik | Mevcut model TEST ort. R / kazanma | Yeni model TEST ort. R / kazanma | Karar |
 |---|---|---|---|---|---|
-| 15m | mevcut | 74/26 | 0.043 / %51.8 (8533) | 0.035 / %51.4 (3261) | ❌ mevcut kalır |
-| 30m | mevcut | 74/26 | 0.02 / %50.0 (4256) | 0.056 / %52.0 (1637) | ✅ benimsendi |
-| 1h | IC+ | 70/30 | 0.036 / %49.9 (2121) | -0.003 / %49.1 (629) | ❌ mevcut kalır |
-| 4h | IC+ | 62/38 | 0.196 / %57.0 (509) | 0.357 / %65.0 (512) | ✅ benimsendi |
+| 15m | mevcut | 74/26 | 0.039 / %52.2 (8207) | -0.011 / %49.6 (3082) | ❌ mevcut kalır |
+| 30m | mevcut | 55/45 | 0.009 / %49.9 (4068) | 0.01 / %49.8 (4224) | ✅ benimsendi |
+| 1h | mevcut | 74/26 | 0.034 / %50.2 (1981) | 0.066 / %51.7 (776) | ✅ benimsendi |
+| 4h | mevcut | 55/45 | 0.119 / %55.7 (476) | 0.179 / %58.2 (519) | ✅ benimsendi |
 
 Ağırlıklar:
 - 15m: Trend 20, Momentum 18, Open Interest 15, Hacim 10, Funding+L/S 10, FVG+Likidite avı 10, VWAP 5
 - 30m: Trend 20, Momentum 18, Open Interest 15, Hacim 10, Funding+L/S 10, FVG+Likidite avı 10, VWAP 5
-- 1h: Hacim 58.9, FVG+Likidite avı 41.1
-- 4h: Trend 30.2, FVG+Likidite avı 69.8
+- 1h: Trend 20, Momentum 18, Open Interest 15, Hacim 10, Funding+L/S 10, FVG+Likidite avı 10, VWAP 5
+- 4h: Trend 20, Momentum 18, Open Interest 15, Hacim 10, Funding+L/S 10, FVG+Likidite avı 10, VWAP 5
 
 ## 4. Strateji yarışması (yalnız canlı botun da görebildiği veriler; eğitimde seçildi, TEST'te sınandı)
 
-### 15m — 208 strateji denendi · ❌ hiçbiri yeterince iyi değil, mevcut kalır
+### 15m — 217 strateji denendi · ✅ kazanan benimsendi
 
-Mevcut (trend, filtresiz) TEST: 2910 işlem, kazanma %51.7, ort R 0.046, PF 0.95
+Mevcut (trend, filtresiz) TEST: 2843 işlem, kazanma %50.3, ort R 0.002, PF 0.81
 
 | # | Strateji | Eğitim ort R (n) | TEST ort R | TEST kazanma | TEST PF | 5x ort ROE | 10x ort ROE | 10x likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Likidite avı tersine dönüş +üst trend yönünde, SL1.0/TP1.5-2.5 | 0.045 (3940) | 0.008 | %40.6 (1607) | 0.78 | %-0.61 | %-1.21 | 1 |
-| 2 | Geri çekilmede limit giriş (skor ≥66 / ≤34, dip-tepe aralığının en fazla %50'inde, 0.382 Fibonacci geri çekilmesine limit emir, 6 mum geçerli, stop son 12 mumun dibinin/tepesinin ötesi, hedef 1.5R / 3.0R) | 0.056 (1878) | 0.009 | %39.3 (754) | 0.94 | %-0.29 | %-0.53 | 2 |
-| 3 | Geri çekilmede limit giriş (skor ≥66 / ≤34, dip-tepe aralığının en fazla %50'inde, 0.5 Fibonacci geri çekilmesine limit emir, 6 mum geçerli, stop son 12 mumun dibinin/tepesinin ötesi, hedef 1.5R / 3.0R) | 0.056 (1878) | 0.009 | %39.3 (754) | 0.94 | %-0.29 | %-0.53 | 2 |
-| 4 | Geri çekilmede limit giriş (skor ≥58 / ≤42, dip-tepe aralığının en fazla %50'inde, fiyatın 0.5 ATR gerisine limit emir, 6 mum geçerli, stop son 12 mumun dibinin/tepesinin ötesi, hedef 1.0R / 2.0R) | 0.043 (2790) | -0.022 | %47.3 (1155) | 0.92 | %-0.25 | %-0.57 | 3 |
-| 5 | Geri çekilmede limit giriş (skor ≥66 / ≤34, dip-tepe aralığının en fazla %50'inde, fiyatın 0.5 ATR gerisine limit emir, 6 mum geçerli, stop son 12 mumun dibinin/tepesinin ötesi, hedef 1.0R / 2.0R) | 0.052 (1749) | -0.003 | %47.1 (694) | 0.93 | %-0.22 | %-0.41 | 2 |
+| 1 | Kazanan ortak noktaları kuralı (skor ≥55 / ≤45 VE Z-Score (yön) ≤ -0.53 VE VWAP bileşeni (yön) ≥ 0.74 VE ATR % ≥ 0.38), SL1.0/TP1.5-2.5 | 0.133 (2322) | 0.175 | %46.5 (958) | 1.07 | %0.15 | %0.3 | 0 |
+| 2 | Kazanan ortak noktaları kuralı (skor ≥55 / ≤45 VE Z-Score (yön) ≤ -0.53 VE VWAP'tan uzaklık ATR (yön) ≥ 1.92 VE ATR % ≥ 0.38), SL1.0/TP1.5-2.5 | 0.133 (2322) | 0.175 | %46.5 (958) | 1.07 | %0.15 | %0.3 | 0 |
+| 3 | Kazanan ortak noktaları kuralı (skor ≥55 / ≤45 VE Z-Score (yön) ≤ -0.53 VE VWAP bileşeni (yön) ≥ 0.83), SL1.0/TP1.5-2.5 | 0.124 (2225) | 0.161 | %45.1 (864) | 1.0 | %0.01 | %0.02 | 0 |
+| 4 | Kazanan ortak noktaları kuralı (skor ≥55 / ≤45 VE Z-Score (yön) ≤ -0.53 VE VWAP'tan uzaklık ATR (yön) ≥ 2.40), SL1.0/TP1.5-2.5 | 0.124 (2225) | 0.161 | %45.1 (864) | 1.0 | %0.01 | %0.02 | 0 |
+| 5 | Kazanan ortak noktaları kuralı (skor ≥55 / ≤45 VE Z-Score (yön) ≤ -0.49 VE VWAP bileşeni (yön) ≥ 0.75 VE ATR % ≥ 0.38), fiyatın 0.5 ATR gerisine limit emirle giriş (6 mum geçerli), SL1.0/TP1.5-2.5 | 0.14 (1617) | 0.085 | %42.6 (624) | 0.99 | %-0.03 | %-0.07 | 0 |
 
 ### 30m — 207 strateji denendi · ❌ hiçbiri yeterince iyi değil, mevcut kalır
 
-Mevcut (trend, filtresiz) TEST: 1440 işlem, kazanma %53.1, ort R 0.093, PF 1.03
+Mevcut (trend, filtresiz) TEST: 1422 işlem, kazanma %52.9, ort R 0.081, PF 0.98
 
 | # | Strateji | Eğitim ort R (n) | TEST ort R | TEST kazanma | TEST PF | 5x ort ROE | 10x ort ROE | 10x likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Geri çekilmede limit giriş (skor ≥66 / ≤34, dip-tepe aralığının en fazla %50'inde, fiyatın 1.0 ATR gerisine limit emir, 6 mum geçerli, stop son 12 mumun dibinin/tepesinin ötesi, hedef 1.5R / 3.0R) +üst trend yönünde | 0.106 (580) | -0.041 | %37.3 (225) | 0.92 | %-0.34 | %-0.67 | 0 |
-| 2 | Geri çekilmede limit giriş (skor ≥66 / ≤34, dip-tepe aralığının en fazla %50'inde, fiyatın 1.0 ATR gerisine limit emir, 6 mum geçerli, stop son 12 mumun dibinin/tepesinin ötesi, hedef 1.5R / 3.0R) | 0.105 (591) | -0.036 | %37.6 (229) | 0.92 | %-0.38 | %-0.75 | 0 |
-| 3 | Ortalamaya dönüş (|Z|≥3.0, RSI 25/75), SL1.0/TP1.5-2.5 | 0.144 (298) | 0.036 | %39.5 (114) | 0.83 | %-0.93 | %-1.58 | 1 |
-| 4 | Ortalamaya dönüş (|Z|≥3.0, RSI 25/75, likidite avı şart), SL1.0/TP1.5-2.5 | 0.219 (112) | -0.24 | %29.4 (51) | 0.47 | %-3.36 | %-6.73 | 0 |
-| 5 | Ortalamaya dönüş (|Z|≥2.5, RSI 25/75, likidite avı şart), SL1.0/TP1.5-2.5 | 0.14 (255) | -0.202 | %31.4 (121) | 0.54 | %-2.46 | %-4.92 | 0 |
+| 1 | Geri çekilmede limit giriş (skor ≥66 / ≤34, dip-tepe aralığının en fazla %50'inde, fiyatın 1.0 ATR gerisine limit emir, 6 mum geçerli, stop son 12 mumun dibinin/tepesinin ötesi, hedef 1.5R / 3.0R) | 0.064 (585) | 0.061 | %41.8 (220) | 0.96 | %-0.17 | %-0.34 | 0 |
+| 2 | Geri çekilmede limit giriş (skor ≥66 / ≤34, dip-tepe aralığının en fazla %50'inde, fiyatın 1.0 ATR gerisine limit emir, 6 mum geçerli, stop son 12 mumun dibinin/tepesinin ötesi, hedef 1.5R / 3.0R) +üst trend yönünde | 0.063 (573) | 0.052 | %41.6 (214) | 0.93 | %-0.3 | %-0.59 | 0 |
+| 3 | Geri çekilmede limit giriş (skor ≥58 / ≤42, dip-tepe aralığının en fazla %70'inde, 0.382 Fibonacci geri çekilmesine limit emir, 6 mum geçerli, stop son 12 mumun dibinin/tepesinin ötesi, hedef 1.5R / 3.0R) | 0.037 (1636) | 0.145 | %44.5 (658) | 1.12 | %0.66 | %1.32 | 0 |
+| 4 | Geri çekilmede limit giriş (skor ≥58 / ≤42, dip-tepe aralığının en fazla %70'inde, 0.382 Fibonacci geri çekilmesine limit emir, 6 mum geçerli, stop son 12 mumun dibinin/tepesinin ötesi, hedef 1.0R / 2.0R) | 0.031 (1870) | 0.066 | %51.5 (732) | 1.02 | %0.11 | %0.23 | 0 |
+| 5 | Geri çekilmede limit giriş (skor ≥58 / ≤42, dip-tepe aralığının en fazla %70'inde, 0.382 Fibonacci geri çekilmesine limit emir, 6 mum geçerli, stop son 12 mumun dibinin/tepesinin ötesi, hedef 1.5R / 3.0R) +üst trend yönünde | 0.032 (1643) | 0.149 | %44.5 (659) | 1.12 | %0.66 | %1.33 | 0 |
 
 ### 1h — 217 strateji denendi · ✅ kazanan benimsendi
 
-Mevcut (trend, filtresiz) TEST: 746 işlem, kazanma %56.0, ort R 0.171, PF 1.19
+Mevcut (trend, filtresiz) TEST: 731 işlem, kazanma %54.2, ort R 0.145, PF 1.15
 
 | # | Strateji | Eğitim ort R (n) | TEST ort R | TEST kazanma | TEST PF | 5x ort ROE | 10x ort ROE | 10x likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Trend takibi (skor ≥58 / ≤42) +üst trend yönünde, SL1.0/TP1.5-2.5 | 0.087 (2032) | 0.193 | %46.3 (848) | 1.16 | %0.79 | %1.59 | 1 |
-| 2 | Trend takibi (skor ≥58 / ≤42), SL1.0/TP1.5-2.5 | 0.084 (2040) | 0.181 | %45.8 (854) | 1.14 | %0.69 | %1.39 | 1 |
-| 3 | Trend takibi (skor ≥66 / ≤34), SL1.0/TP1.5-2.5 | 0.083 (2039) | 0.176 | %45.7 (855) | 1.13 | %0.65 | %1.31 | 1 |
-| 4 | Trend takibi (skor ≥66 / ≤34) +üst trend yönünde, SL1.0/TP1.5-2.5 | 0.083 (2034) | 0.188 | %46.2 (848) | 1.15 | %0.73 | %1.48 | 1 |
-| 5 | Kazanan ortak noktaları kuralı (skor ≥55 / ≤45 VE VWAP bileşeni (yön) ≥ 0.84 VE Z-Score (yön) ≤ 1.74 VE Trend (yön) ≥ 0.73), SL1.0/TP1.5-2.5 | 0.171 (442) | 0.29 | %47.0 (200) | 1.34 | %1.96 | %3.22 | 2 |
+| 1 | Kazanan ortak noktaları kuralı (skor ≥55 / ≤45 VE VWAP bileşeni (yön) ≥ 0.76 VE Momentum (yön) ≤ 0.18 VE RVOL ≤ 0.94), SL1.0/TP1.5-2.5 | 0.191 (474) | 0.429 | %51.7 (174) | 1.77 | %2.83 | %5.66 | 0 |
+| 2 | Kazanan ortak noktaları kuralı (skor ≥55 / ≤45 VE VWAP'tan uzaklık ATR (yön) ≥ 1.98 VE Momentum (yön) ≤ 0.18 VE RVOL ≤ 0.94), SL1.0/TP1.5-2.5 | 0.191 (474) | 0.429 | %51.7 (174) | 1.77 | %2.83 | %5.66 | 0 |
+| 3 | Kazanan ortak noktaları kuralı (skor ≥55 / ≤45 VE VWAP bileşeni (yön) ≥ 0.76 VE Momentum (yön) ≤ 0.18 VE ATR % ≥ 0.83), SL1.0/TP1.5-2.5 | 0.163 (520) | 0.293 | %47.5 (200) | 1.46 | %2.11 | %4.21 | 0 |
+| 4 | Kazanan ortak noktaları kuralı (skor ≥55 / ≤45 VE VWAP'tan uzaklık ATR (yön) ≥ 1.98 VE Momentum (yön) ≤ 0.18 VE ATR % ≥ 0.83), SL1.0/TP1.5-2.5 | 0.163 (520) | 0.293 | %47.5 (200) | 1.46 | %2.11 | %4.21 | 0 |
+| 5 | Kazanan ortak noktaları kuralı (skor ≥55 / ≤45 VE VWAP bileşeni (yön) ≥ 0.67 VE Momentum (yön) ≤ 0.18), SL1.0/TP1.5-2.5 | 0.122 (843) | 0.393 | %51.2 (299) | 1.68 | %2.7 | %5.41 | 0 |
 
 ### 4h — 190 strateji denendi · ❌ hiçbiri yeterince iyi değil, mevcut kalır
 
-Mevcut (trend, filtresiz) TEST: 193 işlem, kazanma %63.7, ort R 0.373, PF 1.78
+Mevcut (trend, filtresiz) TEST: 187 işlem, kazanma %63.6, ort R 0.385, PF 1.88
 
 | # | Strateji | Eğitim ort R (n) | TEST ort R | TEST kazanma | TEST PF | 5x ort ROE | 10x ort ROE | 10x likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Trend takibi (skor ≥66 / ≤34, VWAP'tan ≤1.0 ATR), SL1.0/TP1.5-2.5 | 0.108 (509) | 0.318 | %50.8 (240) | 1.4 | %3.48 | %7.42 | 3 |
-| 2 | Trend takibi (skor ≥58 / ≤42, VWAP'tan ≤2.0 ATR), SL1.0/TP1.5-2.5 | 0.102 (534) | 0.36 | %51.6 (221) | 1.42 | %3.71 | %7.6 | 2 |
-| 3 | Trend takibi (skor ≥66 / ≤34, VWAP'tan ≤2.0 ATR), SL1.0/TP1.5-2.5 | 0.102 (534) | 0.36 | %51.6 (221) | 1.42 | %3.71 | %7.6 | 2 |
-| 4 | Trend takibi (skor ≥58 / ≤42, VWAP'tan ≤1.0 ATR), SL1.0/TP1.5-2.5 | 0.1 (528) | 0.302 | %50.0 (244) | 1.36 | %3.2 | %6.86 | 3 |
-| 5 | Trend takibi (skor ≥58 / ≤42), SL1.0/TP1.5-2.5 | 0.099 (518) | 0.337 | %51.9 (214) | 1.49 | %4.27 | %7.22 | 3 |
+| 1 | Trend takibi (skor ≥58 / ≤42, VWAP'tan ≤1.0 ATR), SL1.0/TP1.5-2.5 | 0.091 (531) | 0.269 | %48.9 (229) | 1.37 | %2.93 | %5.86 | 0 |
+| 2 | Trend takibi (skor ≥66 / ≤34, VWAP'tan ≤1.0 ATR), SL1.0/TP1.5-2.5 | 0.089 (506) | 0.29 | %50.2 (221) | 1.43 | %3.3 | %6.61 | 0 |
+| 3 | Trend takibi (skor ≥66 / ≤34, VWAP'tan ≤1.0 ATR) +üst trend yönünde, SL1.0/TP1.5-2.5 | 0.086 (502) | 0.29 | %50.2 (221) | 1.43 | %3.3 | %6.61 | 0 |
+| 4 | Trend takibi (skor ≥58 / ≤42, VWAP'tan ≤1.0 ATR) +üst trend yönünde, SL1.0/TP1.5-2.5 | 0.079 (526) | 0.275 | %49.1 (228) | 1.38 | %3.0 | %6.0 | 0 |
+| 5 | Likidite avı tersine dönüş, SL1.5/TP1.5-3.0 | 0.072 (476) | -0.112 | %47.0 (181) | 0.72 | %-3.62 | %-6.64 | 2 |
 
 
 ## 5. 15m (piyasa girişli): kazananlar ve kaybedenler
 
-Tüm olaylar: kazanma %39.8 (eğitim) / %40.9 (test); ort. net R -0.148 / -0.098
+Tüm olaylar: kazanma %39.5 (eğitim) / %40.5 (test); ort. net R -0.155 / -0.119
 
 **Kazanan vs kaybeden girişte o anki durum** (etki = standart fark; ✓ = test döneminde de aynı yönde)
 
 | Özellik | Kazananlarda | Kaybedenlerde | Etki (eğitim) | Etki (test) | |
 |---|---|---|---|---|---|
-| BTC 1s yönü (yön) | 0.155 | 0.184 | -0.029 | -0.037 | ✓ |
-| VWAP bileşeni (yön) | 0.693 | 0.683 | +0.027 | +0.053 | ✓ |
-| Z-Score (yön) | 0.85 | 0.876 | -0.026 | -0.042 | ✓ |
-| VWAP'tan uzaklık ATR (yön) | 2.617 | 2.568 | +0.025 | +0.017 | ✗ |
-| Momentum (yön) | 0.242 | 0.252 | -0.022 | -0.045 | ✓ |
-| Dip-tepe konumu (yön) | 0.723 | 0.726 | -0.017 | +0.036 | ✗ |
-| Üst trend (yön) | 0.669 | 0.662 | +0.014 | +0.001 | ✗ |
-| Saat (UTC) | 11.579 | 11.489 | +0.013 | -0.082 | ✗ |
-| Agresif alım-satım (yön) | 0.015 | 0.015 | +0.008 | +0.004 | ✗ |
-| Likidite avı (yön) | -0.204 | -0.208 | +0.008 | +0.027 | ✗ |
+| BTC 1s yönü (yön) | 0.162 | 0.198 | -0.036 | -0.027 | ✗ |
+| Z-Score (yön) | 0.839 | 0.874 | -0.034 | -0.050 | ✓ |
+| VWAP bileşeni (yön) | 0.696 | 0.687 | +0.025 | +0.042 | ✓ |
+| VWAP'tan uzaklık ATR (yön) | 2.628 | 2.584 | +0.022 | +0.006 | ✗ |
+| Likidite avı (yön) | -0.203 | -0.213 | +0.018 | +0.036 | ✓ |
+| Trend (yön) | 0.771 | 0.776 | -0.015 | +0.002 | ✗ |
+| Momentum (yön) | 0.24 | 0.247 | -0.015 | -0.064 | ✓ |
+| Dip-tepe konumu (yön) | 0.723 | 0.725 | -0.015 | -0.009 | ✗ |
+| RSI (yön, 50 merkez) | 8.931 | 9.022 | -0.011 | -0.039 | ✓ |
+| Agresif alım-satım (yön) | 0.015 | 0.014 | +0.010 | +0.006 | ✗ |
 
 | Kural | Eğitim ort R (n) | Eğitim 1./2. yarı | TEST olay ort R (n) |
 |---|---|---|---|
-| ATR % ≥ 0.82 VE Saat (UTC) ≥ 21.00 VE Dip-tepe konumu (yön) ≥ 0.58 | 0.041 (6478) | 0.005 / 0.089 | -0.06 (3199) |
+| Z-Score (yön) ≤ -0.53 VE VWAP bileşeni (yön) ≥ 0.74 VE ATR % ≥ 0.38 | 0.114 (8847) | 0.126 / 0.103 | 0.05 (3498) |
+| Z-Score (yön) ≤ -0.53 VE VWAP'tan uzaklık ATR (yön) ≥ 1.92 VE ATR % ≥ 0.38 | 0.114 (8847) | 0.126 / 0.103 | 0.05 (3498) |
+| Z-Score (yön) ≤ -0.53 VE VWAP bileşeni (yön) ≥ 0.83 | 0.062 (8422) | 0.049 / 0.073 | 0.033 (3146) |
+| Z-Score (yön) ≤ -0.53 VE VWAP'tan uzaklık ATR (yön) ≥ 2.40 | 0.062 (8422) | 0.049 / 0.073 | 0.033 (3146) |
+| Z-Score (yön) ≤ -0.53 VE Saat (UTC) ≤ 7.00 | 0.032 (8162) | 0.019 / 0.046 | 0.158 (2614) |
 
 ## 5. 15m (limit girişli): kazananlar ve kaybedenler
 
-Tüm olaylar: kazanma %40.0 (eğitim) / %40.2 (test); ort. net R -0.143 / -0.108
+Tüm olaylar: kazanma %39.9 (eğitim) / %39.8 (test); ort. net R -0.147 / -0.131
 
 **Kazanan vs kaybeden girişte o anki durum** (etki = standart fark; ✓ = test döneminde de aynı yönde)
 
 | Özellik | Kazananlarda | Kaybedenlerde | Etki (eğitim) | Etki (test) | |
 |---|---|---|---|---|---|
-| VWAP bileşeni (yön) | 0.696 | 0.682 | +0.039 | +0.051 | ✓ |
-| VWAP'tan uzaklık ATR (yön) | 2.647 | 2.573 | +0.037 | +0.028 | ✗ |
-| BTC 1s yönü (yön) | 0.178 | 0.204 | -0.027 | -0.066 | ✓ |
-| Momentum (yön) | 0.254 | 0.265 | -0.026 | -0.057 | ✓ |
-| Z-Score (yön) | 0.885 | 0.912 | -0.026 | -0.043 | ✓ |
-| Saat (UTC) | 11.501 | 11.329 | +0.025 | -0.071 | ✗ |
-| Dip-tepe konumu (yön) | 0.727 | 0.73 | -0.017 | +0.043 | ✗ |
-| ATR % | 0.718 | 0.71 | +0.017 | -0.003 | ✗ |
-| RSI (yön, 50 merkez) | 9.167 | 9.275 | -0.014 | -0.024 | ✗ |
-| Üst trend (yön) | 0.669 | 0.662 | +0.013 | -0.006 | ✗ |
+| VWAP bileşeni (yön) | 0.698 | 0.686 | +0.032 | +0.052 | ✓ |
+| Z-Score (yön) | 0.877 | 0.908 | -0.030 | -0.049 | ✓ |
+| VWAP'tan uzaklık ATR (yön) | 2.648 | 2.592 | +0.029 | +0.035 | ✓ |
+| ATR % | 0.721 | 0.708 | +0.029 | -0.012 | ✗ |
+| Likidite avı (yön) | -0.213 | -0.224 | +0.019 | +0.040 | ✓ |
+| Momentum (yön) | 0.251 | 0.259 | -0.017 | -0.079 | ✓ |
+| BTC 1s yönü (yön) | 0.197 | 0.213 | -0.016 | -0.077 | ✓ |
+| RSI (yön, 50 merkez) | 9.133 | 9.254 | -0.015 | -0.031 | ✓ |
+| Dip-tepe konumu (yön) | 0.726 | 0.729 | -0.015 | +0.007 | ✗ |
+| Üst trend (yön) | 0.664 | 0.67 | -0.013 | +0.014 | ✗ |
 
 | Kural | Eğitim ort R (n) | Eğitim 1./2. yarı | TEST olay ort R (n) |
 |---|---|---|---|
+| Z-Score (yön) ≤ -0.49 VE VWAP bileşeni (yön) ≥ 0.75 VE ATR % ≥ 0.38 | 0.128 (6347) | 0.127 / 0.13 | -0.024 (2475) |
+| Z-Score (yön) ≤ -0.49 VE VWAP'tan uzaklık ATR (yön) ≥ 1.92 VE ATR % ≥ 0.38 | 0.128 (6347) | 0.127 / 0.13 | -0.024 (2475) |
+| Z-Score (yön) ≤ -0.49 VE VWAP bileşeni (yön) ≥ 0.75 | 0.038 (8163) | 0.022 / 0.053 | -0.04 (2995) |
+| Z-Score (yön) ≤ -0.49 VE VWAP'tan uzaklık ATR (yön) ≥ 1.92 | 0.038 (8163) | 0.022 / 0.053 | -0.04 (2995) |
+| Z-Score (yön) ≤ -0.49 VE Saat (UTC) ≤ 7.00 | 0.043 (6022) | 0.044 / 0.042 | 0.249 (1809) |
 
 ## 5. 1h (piyasa girişli): kazananlar ve kaybedenler
 
-Tüm olaylar: kazanma %41.3 (eğitim) / %45.2 (test); ort. net R -0.025 / 0.125
+Tüm olaylar: kazanma %40.9 (eğitim) / %45.4 (test); ort. net R -0.037 / 0.132
 
 **Kazanan vs kaybeden girişte o anki durum** (etki = standart fark; ✓ = test döneminde de aynı yönde)
 
 | Özellik | Kazananlarda | Kaybedenlerde | Etki (eğitim) | Etki (test) | |
 |---|---|---|---|---|---|
-| Hacim (yön) | 0.185 | 0.171 | +0.061 | -0.059 | ✗ |
-| VWAP'tan uzaklık ATR (yön) | 1.092 | 1.034 | +0.054 | +0.040 | ✓ |
-| VWAP bileşeni (yön) | 0.414 | 0.395 | +0.051 | +0.060 | ✓ |
-| ATR % | 1.447 | 1.475 | -0.034 | +0.023 | ✗ |
-| Üst trend (yön) | 0.661 | 0.644 | +0.032 | +0.149 | ✓ |
-| Trend (yön) | 0.763 | 0.752 | +0.028 | +0.123 | ✓ |
-| Dip-tepe konumu (yön) | 0.727 | 0.723 | +0.024 | +0.136 | ✓ |
-| Likidite avı (yön) | -0.235 | -0.221 | -0.023 | -0.019 | ✗ |
-| RVOL | 1.069 | 1.098 | -0.021 | -0.086 | ✓ |
-| RSI (yön, 50 merkez) | 9.786 | 9.632 | +0.020 | -0.006 | ✗ |
+| Hacim (yön) | 0.186 | 0.173 | +0.056 | -0.024 | ✗ |
+| VWAP'tan uzaklık ATR (yön) | 1.1 | 1.041 | +0.055 | +0.027 | ✗ |
+| VWAP bileşeni (yön) | 0.417 | 0.398 | +0.051 | +0.048 | ✓ |
+| RVOL | 1.062 | 1.088 | -0.026 | -0.141 | ✓ |
+| Saat (UTC) | 11.662 | 11.483 | +0.026 | -0.047 | ✗ |
+| ATR % | 1.454 | 1.471 | -0.021 | -0.070 | ✓ |
+| BTC 1s yönü (yön) | 0.24 | 0.258 | -0.019 | -0.038 | ✓ |
+| Dip-tepe konumu (yön) | 0.731 | 0.729 | +0.014 | +0.162 | ✓ |
+| RSI (yön, 50 merkez) | 9.832 | 9.735 | +0.013 | -0.013 | ✗ |
+| Üst trend (yön) | 0.649 | 0.642 | +0.013 | +0.203 | ✓ |
 
 | Kural | Eğitim ort R (n) | Eğitim 1./2. yarı | TEST olay ort R (n) |
 |---|---|---|---|
-| VWAP bileşeni (yön) ≥ 0.84 VE Z-Score (yön) ≤ 1.74 VE Trend (yön) ≥ 0.73 | 0.225 (1717) | 0.254 / 0.197 | 0.199 (812) |
-| VWAP'tan uzaklık ATR (yön) ≥ 2.48 VE Z-Score (yön) ≤ 1.74 VE Trend (yön) ≥ 0.73 | 0.225 (1717) | 0.254 / 0.197 | 0.199 (812) |
-| VWAP bileşeni (yön) ≥ 0.84 VE Z-Score (yön) ≤ 1.74 VE Hacim (yön) ≥ 0.24 | 0.233 (1580) | 0.171 / 0.285 | 0.144 (753) |
-| VWAP'tan uzaklık ATR (yön) ≥ 2.48 VE Z-Score (yön) ≤ 1.74 VE Hacim (yön) ≥ 0.24 | 0.233 (1580) | 0.171 / 0.285 | 0.144 (753) |
-| VWAP bileşeni (yön) ≥ 0.84 VE RVOL ≤ 1.12 VE Hacim (yön) ≥ 0.24 | 0.218 (1765) | 0.151 / 0.274 | 0.16 (819) |
+| VWAP bileşeni (yön) ≥ 0.76 VE Momentum (yön) ≤ 0.18 VE ATR % ≥ 0.83 | 0.237 (1884) | 0.253 / 0.219 | 0.073 (721) |
+| VWAP'tan uzaklık ATR (yön) ≥ 1.98 VE Momentum (yön) ≤ 0.18 VE ATR % ≥ 0.83 | 0.237 (1884) | 0.253 / 0.219 | 0.073 (721) |
+| VWAP bileşeni (yön) ≥ 0.67 VE Momentum (yön) ≤ 0.18 | 0.171 (3554) | 0.18 / 0.162 | 0.219 (1289) |
+| VWAP bileşeni (yön) ≥ 0.76 VE Momentum (yön) ≤ 0.18 VE RVOL ≤ 0.94 | 0.243 (1596) | 0.233 / 0.252 | 0.179 (556) |
+| VWAP'tan uzaklık ATR (yön) ≥ 1.98 VE Momentum (yön) ≤ 0.18 VE RVOL ≤ 0.94 | 0.243 (1596) | 0.233 / 0.252 | 0.179 (556) |
 
 ## 5. 1h (limit girişli): kazananlar ve kaybedenler
 
-Tüm olaylar: kazanma %41.6 (eğitim) / %41.8 (test); ort. net R -0.023 / 0.034
+Tüm olaylar: kazanma %41.5 (eğitim) / %42.8 (test); ort. net R -0.026 / 0.055
 
 **Kazanan vs kaybeden girişte o anki durum** (etki = standart fark; ✓ = test döneminde de aynı yönde)
 
 | Özellik | Kazananlarda | Kaybedenlerde | Etki (eğitim) | Etki (test) | |
 |---|---|---|---|---|---|
-| Hacim (yön) | 0.184 | 0.172 | +0.050 | -0.057 | ✗ |
-| Üst trend (yön) | 0.662 | 0.643 | +0.037 | +0.155 | ✓ |
-| Trend (yön) | 0.765 | 0.752 | +0.035 | +0.122 | ✓ |
-| Likidite avı (yön) | -0.239 | -0.227 | -0.020 | -0.006 | ✗ |
-| BTC 1s yönü (yön) | 0.26 | 0.241 | +0.020 | -0.022 | ✗ |
-| Momentum (yön) | 0.298 | 0.306 | -0.018 | +0.056 | ✗ |
-| Dip-tepe konumu (yön) | 0.726 | 0.729 | -0.017 | +0.104 | ✗ |
-| VWAP'tan uzaklık ATR (yön) | 1.086 | 1.069 | +0.016 | +0.029 | ✗ |
-| RVOL | 1.114 | 1.138 | -0.015 | -0.039 | ✓ |
-| Agresif alım-satım (yön) | 0.011 | 0.01 | +0.015 | +0.003 | ✗ |
+| Hacim (yön) | 0.184 | 0.174 | +0.043 | -0.074 | ✗ |
+| Üst trend (yön) | 0.658 | 0.641 | +0.033 | +0.177 | ✓ |
+| Momentum (yön) | 0.292 | 0.304 | -0.028 | +0.033 | ✗ |
+| ATR % | 1.476 | 1.452 | +0.028 | -0.060 | ✗ |
+| Trend (yön) | 0.764 | 0.754 | +0.027 | +0.126 | ✓ |
+| VWAP'tan uzaklık ATR (yön) | 1.101 | 1.072 | +0.027 | -0.008 | ✗ |
+| RVOL | 1.1 | 1.127 | -0.024 | -0.117 | ✓ |
+| FVG+Likidite (yön) | -0.005 | -0.01 | +0.013 | +0.024 | ✗ |
+| Agresif alım-satım (yön) | 0.01 | 0.011 | -0.013 | +0.003 | ✗ |
+| Saat (UTC) | 11.622 | 11.529 | +0.013 | +0.027 | ✗ |
 
 | Kural | Eğitim ort R (n) | Eğitim 1./2. yarı | TEST olay ort R (n) |
 |---|---|---|---|
-| VWAP bileşeni (yön) ≥ 0.85 VE Saat (UTC) ≤ 12.00 VE RVOL ≤ 2.03 | 0.224 (1494) | 0.34 / 0.076 | -0.011 (732) |
-| VWAP'tan uzaklık ATR (yön) ≥ 2.50 VE Saat (UTC) ≤ 12.00 VE RVOL ≤ 2.03 | 0.224 (1494) | 0.34 / 0.076 | -0.011 (732) |
-| Dip-tepe konumu (yön) ≤ 0.49 VE VWAP bileşeni (yön) ≥ 0.23 VE Agresif alım-satım (yön) ≤ 0.05 | 0.234 (1146) | 0.449 / 0.03 | -0.119 (370) |
-| Dip-tepe konumu (yön) ≤ 0.49 VE VWAP'tan uzaklık ATR (yön) ≥ 0.46 VE Agresif alım-satım (yön) ≤ 0.05 | 0.234 (1146) | 0.449 / 0.03 | -0.119 (370) |
-| Dip-tepe konumu (yön) ≤ 0.49 VE Saat (UTC) ≥ 16.00 | 0.199 (1226) | 0.338 / 0.077 | 0.064 (489) |
+| VWAP bileşeni (yön) ≥ 0.85 VE Saat (UTC) ≤ 12.00 VE RVOL ≤ 2.02 | 0.249 (1549) | 0.354 / 0.135 | -0.13 (767) |
+| VWAP'tan uzaklık ATR (yön) ≥ 2.50 VE Saat (UTC) ≤ 12.00 VE RVOL ≤ 2.02 | 0.249 (1549) | 0.354 / 0.135 | -0.13 (767) |
+| VWAP bileşeni (yön) ≥ 0.85 VE Hacim (yön) ≤ 0.37 VE ATR % ≥ 0.99 | 0.254 (1154) | 0.365 / 0.098 | 0.016 (544) |
+| VWAP'tan uzaklık ATR (yön) ≥ 2.50 VE Hacim (yön) ≤ 0.37 VE ATR % ≥ 0.99 | 0.254 (1154) | 0.365 / 0.098 | 0.016 (544) |
+| VWAP bileşeni (yön) ≥ 0.85 VE Hacim (yön) ≤ 0.37 VE Trend (yön) ≥ 0.73 | 0.254 (1146) | 0.385 / 0.056 | 0.11 (437) |
 
 IC (bilgi katsayısı): gösterge puanı ile sonraki getiri arasındaki sıralama korelasyonu. Piyasada 0.02–0.05 bile anlamlıdır; negatif ise gösterge ters çalışıyor demektir.
 Geçmiş performans geleceği garanti etmez.

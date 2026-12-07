@@ -9521,11 +9521,15 @@
   [
    1796644004904,
    4694.65
+  ],
+  [
+   1796644904962,
+   4694.65
   ]
  ],
  "errors": [],
  "halted": false,
  "equity": 4694.65,
  "pending": {},
- "no_edge_note": true
+ "no_edge_note": false
 }

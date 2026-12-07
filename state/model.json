@@ -1,5 +1,5 @@
 {
- "time": 1796354455046,
+ "time": 1796644041359,
  "tfs": {
   "15m": {
    "weights": {
@@ -14,9 +14,9 @@
    "long_th": 58,
    "short_th": 42.99,
    "learned": false,
-   "test_avg_R": -0.011,
-   "test_win": 49.6,
-   "baseline_test_avg_R": 0.039,
+   "test_avg_R": -0.054,
+   "test_win": 48.0,
+   "baseline_test_avg_R": 0.058,
    "live_weights": {
     "trend": 20,
     "momentum": 18,
@@ -32,17 +32,17 @@
      [
       "z",
       "<=",
-      -0.5345763695944437
+      -0.5258903398273015
      ],
      [
       "vwap",
       ">=",
-      0.7436819418644243
+      0.8343218791964314
      ],
      [
-      "atrp",
+      "trend",
       ">=",
-      0.38183365803684977
+      1.0
      ]
     ],
     "htf": null,
@@ -51,60 +51,58 @@
     "tp2": 2.5,
     "max_new": 3
    },
-   "strategy_name": "Kazanan ortak noktaları kuralı (skor ≥55 / ≤45 VE Z-Score (yön) ≤ -0.53 VE VWAP bileşeni (yön) ≥ 0.74 VE ATR % ≥ 0.38), SL1.0/TP1.5-2.5",
-   "strategy_adopted": true,
-   "strategy_mode": "doğrulandı",
+   "strategy_name": "Kazanan ortak noktaları kuralı (skor ≥55 / ≤45 VE Z-Score (yön) ≤ -0.53 VE VWAP bileşeni (yön) ≥ 0.83 VE Trend (yön) ≥ 1.00), SL1.0/TP1.5-2.5",
+   "strategy_adopted": false,
+   "strategy_mode": "ileri test",
    "strategy_test": {
     "5": {
-     "n": 958,
-     "win": 46.5,
-     "avg_roe": 0.15,
-     "med_roe": -2.54,
-     "pf": 1.07,
-     "avg_R": 0.175,
-     "net_100": 142.0,
-     "max_dd_100": 239.0,
+     "n": 656,
+     "win": 43.0,
+     "avg_roe": -0.03,
+     "med_roe": -2.35,
+     "pf": 0.99,
+     "avg_R": 0.13,
+     "net_100": -17.0,
+     "max_dd_100": 361.0,
      "liq": 0,
-     "avg_bars": 7.5,
+     "avg_bars": 7.2,
      "reasons": {
-      "SL": 513,
-      "TP1→BE": 167,
-      "TP2": 276,
-      "SÜRE": 2
+      "SL": 371,
+      "TP1→BE": 91,
+      "TP2": 194
      },
      "long": {
-      "n": 404,
-      "win": 37.6
+      "n": 238,
+      "win": 36.6
      },
      "short": {
-      "n": 554,
-      "win": 52.9
+      "n": 418,
+      "win": 46.7
      }
     },
     "10": {
-     "n": 958,
-     "win": 46.5,
-     "avg_roe": 0.3,
-     "med_roe": -5.07,
-     "pf": 1.07,
-     "avg_R": 0.175,
-     "net_100": 284.0,
-     "max_dd_100": 478.0,
+     "n": 656,
+     "win": 43.0,
+     "avg_roe": -0.05,
+     "med_roe": -4.71,
+     "pf": 0.99,
+     "avg_R": 0.13,
+     "net_100": -35.0,
+     "max_dd_100": 722.0,
      "liq": 0,
-     "avg_bars": 7.5,
+     "avg_bars": 7.2,
      "reasons": {
-      "SL": 513,
-      "TP1→BE": 167,
-      "TP2": 276,
-      "SÜRE": 2
+      "SL": 371,
+      "TP1→BE": 91,
+      "TP2": 194
      },
      "long": {
-      "n": 404,
-      "win": 37.6
+      "n": 238,
+      "win": 36.6
      },
      "short": {
-      "n": 554,
-      "win": 52.9
+      "n": 418,
+      "win": 46.7
      }
     }
    }
@@ -122,9 +120,9 @@
    "long_th": 55,
    "short_th": 45,
    "learned": true,
-   "test_avg_R": 0.01,
-   "test_win": 49.8,
-   "baseline_test_avg_R": 0.009,
+   "test_avg_R": 0.054,
+   "test_win": 51.7,
+   "baseline_test_avg_R": 0.051,
    "live_weights": {
     "trend": 20,
     "momentum": 18,
@@ -133,44 +131,76 @@
     "vwap": 5
    },
    "strategy": {
-    "type": "trend",
+    "type": "pullback",
     "lt": 58,
-    "st": 42.99,
-    "max_ext": null,
-    "htf": null,
-    "sl": 1.5,
-    "tp1": 1.5,
-    "tp2": 3.0,
+    "st": 42,
+    "max_pos": 0.7,
+    "entry": "atr",
+    "k": 0.5,
+    "expire": 6,
+    "stop_lb": 12,
+    "buf": 0.3,
+    "max_risk": 3.0,
+    "tp1": 1.0,
+    "tp2": 2.0,
+    "htf": "with",
     "max_new": 3
    },
-   "strategy_name": "Trend takibi (skor ≥58 / ≤43), SL1.5/TP1.5-3.0",
-   "strategy_adopted": false,
-   "strategy_mode": "varsayılan",
+   "strategy_name": "Geri çekilmede limit giriş (skor ≥58 / ≤42, dip-tepe aralığının en fazla %70'inde, fiyatın 0.5 ATR gerisine limit emir, 6 mum geçerli, stop son 12 mumun dibinin/tepesinin ötesi, hedef 1.0R / 2.0R) +üst trend yönünde",
+   "strategy_adopted": true,
+   "strategy_mode": "doğrulandı",
    "strategy_test": {
     "5": {
-     "n": 1422,
-     "win": 52.9,
-     "avg_roe": -0.09,
-     "med_roe": 1.55,
-     "pf": 0.98,
-     "avg_R": 0.081,
-     "net_100": -132.0,
-     "max_dd_100": 649.0,
+     "n": 738,
+     "win": 52.8,
+     "avg_roe": 1.02,
+     "med_roe": 1.6,
+     "pf": 1.22,
+     "avg_R": 0.099,
+     "net_100": 755.0,
+     "max_dd_100": 554.0,
      "liq": 0,
-     "avg_bars": 10.1,
+     "avg_bars": 15.4,
      "reasons": {
-      "SL": 669,
-      "TP1→BE": 341,
-      "TP2": 403,
-      "SÜRE": 9
+      "TP2": 224,
+      "SL": 343,
+      "TP1→BE": 161,
+      "SÜRE": 10
      },
      "long": {
-      "n": 458,
-      "win": 40.8
+      "n": 223,
+      "win": 43.5
      },
      "short": {
-      "n": 964,
-      "win": 58.6
+      "n": 515,
+      "win": 56.9
+     }
+    },
+    "10": {
+     "n": 738,
+     "win": 52.8,
+     "avg_roe": 2.04,
+     "med_roe": 3.21,
+     "pf": 1.22,
+     "avg_R": 0.099,
+     "net_100": 1507.0,
+     "max_dd_100": 1108.0,
+     "liq": 1,
+     "avg_bars": 15.4,
+     "reasons": {
+      "TP2": 224,
+      "SL": 342,
+      "TP1→BE": 161,
+      "SÜRE": 10,
+      "LİKİDASYON": 1
+     },
+     "long": {
+      "n": 223,
+      "win": 43.5
+     },
+     "short": {
+      "n": 515,
+      "win": 56.9
      }
     }
    }
@@ -185,120 +215,12 @@
     "smc": 10,
     "vwap": 5
    },
-   "long_th": 74,
-   "short_th": 26,
-   "learned": true,
-   "test_avg_R": 0.066,
-   "test_win": 51.7,
-   "baseline_test_avg_R": 0.034,
-   "live_weights": {
-    "trend": 20,
-    "momentum": 18,
-    "volume": 10,
-    "smc": 10,
-    "vwap": 5
-   },
-   "strategy": {
-    "type": "rules",
-    "lt": 55,
-    "st": 45,
-    "conds": [
-     [
-      "vwap",
-      ">=",
-      0.7573727613867732
-     ],
-     [
-      "momentum",
-      "<=",
-      0.1827418617563557
-     ],
-     [
-      "rvol",
-      "<=",
-      0.9414683180024461
-     ]
-    ],
-    "htf": null,
-    "sl": 1.0,
-    "tp1": 1.5,
-    "tp2": 2.5,
-    "max_new": 3
-   },
-   "strategy_name": "Kazanan ortak noktaları kuralı (skor ≥55 / ≤45 VE VWAP bileşeni (yön) ≥ 0.76 VE Momentum (yön) ≤ 0.18 VE RVOL ≤ 0.94), SL1.0/TP1.5-2.5",
-   "strategy_adopted": true,
-   "strategy_mode": "doğrulandı",
-   "strategy_test": {
-    "5": {
-     "n": 174,
-     "win": 51.7,
-     "avg_roe": 2.83,
-     "med_roe": 3.08,
-     "pf": 1.77,
-     "avg_R": 0.429,
-     "net_100": 493.0,
-     "max_dd_100": 174.0,
-     "liq": 0,
-     "avg_bars": 7.5,
-     "reasons": {
-      "TP2": 73,
-      "SL": 84,
-      "TP1→BE": 16,
-      "SÜRE": 1
-     },
-     "long": {
-      "n": 52,
-      "win": 13.5
-     },
-     "short": {
-      "n": 122,
-      "win": 68.0
-     }
-    },
-    "10": {
-     "n": 174,
-     "win": 51.7,
-     "avg_roe": 5.66,
-     "med_roe": 6.17,
-     "pf": 1.77,
-     "avg_R": 0.429,
-     "net_100": 985.0,
-     "max_dd_100": 349.0,
-     "liq": 0,
-     "avg_bars": 7.5,
-     "reasons": {
-      "TP2": 73,
-      "SL": 84,
-      "TP1→BE": 16,
-      "SÜRE": 1
-     },
-     "long": {
-      "n": 52,
-      "win": 13.5
-     },
-     "short": {
-      "n": 122,
-      "win": 68.0
-     }
-    }
-   }
-  },
-  "4h": {
-   "weights": {
-    "trend": 20,
-    "momentum": 18,
-    "oi": 15,
-    "volume": 10,
-    "deriv": 10,
-    "smc": 10,
-    "vwap": 5
-   },
-   "long_th": 55,
-   "short_th": 45,
-   "learned": true,
-   "test_avg_R": 0.179,
-   "test_win": 58.2,
-   "baseline_test_avg_R": 0.119,
+   "long_th": 58,
+   "short_th": 42.99,
+   "learned": false,
+   "test_avg_R": -0.064,
+   "test_win": 45.4,
+   "baseline_test_avg_R": 0.077,
    "live_weights": {
     "trend": 20,
     "momentum": 18,
@@ -322,29 +244,118 @@
    "strategy_mode": "varsayılan",
    "strategy_test": {
     "5": {
-     "n": 187,
-     "win": 63.6,
-     "avg_roe": 7.79,
-     "med_roe": 11.53,
-     "pf": 1.88,
-     "avg_R": 0.385,
-     "net_100": 1457.0,
-     "max_dd_100": 778.0,
+     "n": 771,
+     "win": 54.0,
+     "avg_roe": 0.98,
+     "med_roe": 3.3,
+     "pf": 1.16,
+     "avg_R": 0.126,
+     "net_100": 753.0,
+     "max_dd_100": 591.0,
      "liq": 0,
-     "avg_bars": 9.7,
+     "avg_bars": 9.6,
      "reasons": {
-      "TP2": 78,
-      "TP1→BE": 32,
-      "SL": 67,
-      "SÜRE": 10
+      "TP2": 241,
+      "SL": 353,
+      "TP1→BE": 170,
+      "SÜRE": 7
      },
      "long": {
-      "n": 9,
-      "win": 11.1
+      "n": 217,
+      "win": 39.6
      },
      "short": {
-      "n": 178,
-      "win": 66.3
+      "n": 554,
+      "win": 59.6
+     }
+    }
+   }
+  },
+  "4h": {
+   "weights": {
+    "trend": 20,
+    "momentum": 18,
+    "oi": 15,
+    "volume": 10,
+    "deriv": 10,
+    "smc": 10,
+    "vwap": 5
+   },
+   "long_th": 58,
+   "short_th": 42.99,
+   "learned": false,
+   "test_avg_R": 0.082,
+   "test_win": 53.6,
+   "baseline_test_avg_R": 0.099,
+   "live_weights": {
+    "trend": 20,
+    "momentum": 18,
+    "volume": 10,
+    "smc": 10,
+    "vwap": 5
+   },
+   "strategy": {
+    "type": "sweep",
+    "htf": "with",
+    "sl": 2.0,
+    "tp1": 1.0,
+    "tp2": 2.0,
+    "max_new": 3
+   },
+   "strategy_name": "Likidite avı tersine dönüş +üst trend yönünde, SL2.0/TP1.0-2.0",
+   "strategy_adopted": true,
+   "strategy_mode": "doğrulandı",
+   "strategy_test": {
+    "5": {
+     "n": 78,
+     "win": 84.6,
+     "avg_roe": 11.19,
+     "med_roe": 15.95,
+     "pf": 3.86,
+     "avg_R": 0.341,
+     "net_100": 873.0,
+     "max_dd_100": 99.0,
+     "liq": 0,
+     "avg_bars": 7.2,
+     "reasons": {
+      "TP2": 42,
+      "TP1→BE": 23,
+      "SL": 11,
+      "SÜRE": 2
+     },
+     "long": {
+      "n": 12,
+      "win": 91.7
+     },
+     "short": {
+      "n": 66,
+      "win": 83.3
+     }
+    },
+    "10": {
+     "n": 78,
+     "win": 84.6,
+     "avg_roe": 22.38,
+     "med_roe": 31.89,
+     "pf": 3.86,
+     "avg_R": 0.341,
+     "net_100": 1746.0,
+     "max_dd_100": 197.0,
+     "liq": 0,
+     "avg_bars": 7.2,
+     "reasons": {
+      "TP2": 42,
+      "TP1→BE": 23,
+      "SL": 11,
+      "SÜRE": 2
+     },
+     "long": {
+      "n": 12,
+      "win": 91.7
+     },
+     "short": {
+      "n": 66,
+      "win": 83.3
      }
     }
    }

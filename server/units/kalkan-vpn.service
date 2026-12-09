@@ -1,0 +1,9 @@
+[Unit]
+Description=Kalkan VPN kurulum ve saglik kontrolu (bottan bagimsiz)
+After=network-online.target
+Wants=network-online.target
+[Service]
+Type=oneshot
+ExecStart=/bin/bash /home/kripto/binancebot/server/kalkan-vpn/calistir.sh
+TimeoutStartSec=1500
+Nice=10

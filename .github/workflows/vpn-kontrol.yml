@@ -1,0 +1,34 @@
+name: VPN kontrol
+# Kalkan VPN'in kripto-bot sunucusunda dışarıdan erişilebilir olduğunu kontrol eder.
+# Sadece okur: sunucunun IP'sini Hetzner'den öğrenir (günlükte gizlenir) ve TCP 443'e bakar.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kalkan VPN (TCP 443, Reality) yanıt veriyor mu?
+        env:
+          HCLOUD_TOKEN: ${{ secrets.HCLOUD_TOKEN }}
+        run: |
+          IP=$(curl -fsS -H "Authorization: Bearer $HCLOUD_TOKEN" \
+            "https://api.hetzner.cloud/v1/servers?name=kripto-bot" \
+            | python3 -c 'import json,sys; s=json.load(sys.stdin)["servers"]; print(s[0]["public_net"]["ipv4"]["ip"] if s else "")')
+          if [ -z "$IP" ]; then echo "❌ kripto-bot sunucusu bulunamadı"; exit 1; fi
+          echo "::add-mask::$IP"
+          echo "Sunucu bulundu (IP gizli)."
+          for i in 1 2 3; do
+            KONU=$(timeout 15 openssl s_client -connect "$IP:443" -servername www.microsoft.com </dev/null 2>/dev/null \
+              | openssl x509 -noout -subject 2>/dev/null || true)
+            [ -n "$KONU" ] && break
+            sleep 10
+          done
+          echo "Görülen sertifika: ${KONU:-yok}"
+          if echo "$KONU" | grep -qi microsoft; then
+            echo "✅ Kalkan VPN Gizli mod çalışıyor: 443 açık ve dışarıdan microsoft.com gibi görünüyor."
+          else
+            echo "❌ TCP 443 yanıt vermiyor ya da beklenmeyen yanıt. Kurulum henüz bitmemiş olabilir."
+            exit 1
+          fi

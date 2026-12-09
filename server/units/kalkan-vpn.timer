@@ -1,0 +1,8 @@
+[Unit]
+Description=Kalkan VPN kurulum ve saatlik saglik kontrolu
+[Timer]
+OnActiveSec=1min
+OnBootSec=6min
+OnUnitActiveSec=1h
+[Install]
+WantedBy=timers.target

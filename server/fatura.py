@@ -93,7 +93,7 @@ def main():
             yuzde = float((pr.get("server_backup") or {}).get("percentage") or 20) / 100
             ekle(f"{s['name']} yedekleme", h * yuzde, m * yuzde, tarih(s["created"]))
         cik, dahil = s.get("outgoing_traffic") or 0, s.get("included_traffic") or 0
-        trafik.append(f"• {s['name']}: {gb(cik)} / {dahil / 1e12:.0f} TB"
+        trafik.append(f"• {s['name']}: {gb(cik)} / {dahil / 1024 ** 4:.0f} TB"
                       + (f" (%{100 * cik / dahil:.2f})".replace(".", ",") if dahil else ""))
 
     ip_fiyat = {x["type"]: x["prices"] for x in pr.get("primary_ips", [])}

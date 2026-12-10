@@ -1,0 +1,69 @@
+# 📐 Günlük Formasyon Raporu — 10.12.2026
+
+Geçmiş: 40 coin, 2023'ten bugüne günlük mumlar. Eğitim/TEST ayrımı 14.12.2025.
+Taban (rastgele gün, 7 gün sonra): eğitim %0.58, test %-0.15
+
+## Formasyonlar kriptoda işe yarıyor mu?
+
+| Formasyon | Yön | Eğitim n / 7g isabet / ort R (rastgele) | TEST n / 7g isabet / ort R (rastgele) / PF | Karar |
+|---|---|---|---|---|
+| Sabah yıldızı | ↑ | 36 / %47.2 / -0.409 (-0.067) | 10 / %20.0 / 0.488 (0.488) / 1.96 | az örnek |
+| Ters omuz-baş-omuz | ↑ | 40 / %57.5 / 0.366 (-0.021) | 15 / %73.3 / 0.349 (0.222) / 2.2 | az örnek |
+| Gerçek aşağı kırılım | ↓ | 654 / %44.5 / -0.111 (0.049) | 419 / %60.6 / 0.261 (0.043) / 1.53 | zayıf/karışık |
+| İkili tepe | ↓ | 106 / %59.4 / 0.105 (0.007) | 27 / %59.3 / 0.124 (0.157) / 1.6 | zayıf/karışık |
+| Akşam yıldızı | ↓ | 31 / %64.5 / 0.284 (-0.007) | 19 / %42.1 / 0.114 (-0.229) / 1.2 | az örnek |
+| Yükseliş yutan mum | ↑ | 289 / %42.2 / -0.256 (0.011) | 241 / %39.0 / 0.111 (-0.07) / 1.18 | zayıf/karışık |
+| Boğa tuzağı (sahte yukarı kırılım) | ↓ | 274 / %55.5 / -0.041 (-0.023) | 89 / %55.1 / 0.099 (-0.1) / 1.19 | zayıf/karışık |
+| Trend dönüşü (düşüş yapısı kırıldı) | ↑ | 310 / %43.2 / -0.058 (0.004) | 134 / %46.3 / 0.091 (0.046) / 1.29 | zayıf/karışık |
+| İkili dip | ↑ | 96 / %45.8 / 0.047 (0.036) | 31 / %51.6 / 0.062 (-0.111) / 1.22 | zayıf/karışık |
+| Trend dönüşü (yükseliş yapısı kırıldı) | ↓ | 382 / %50.0 / -0.009 (0.02) | 140 / %54.3 / -0.019 (0.032) / 0.95 | işe yaramıyor |
+| Düşüş yutan mum | ↓ | 253 / %54.9 / -0.158 (0.045) | 82 / %50.0 / -0.019 (0.025) / 0.97 | işe yaramıyor |
+| Ayı tuzağı (sahte aşağı kırılım) | ↑ | 263 / %47.1 / -0.106 (-0.016) | 153 / %37.9 / -0.044 (-0.012) / 0.93 | işe yaramıyor |
+| Omuz-baş-omuz | ↓ | 51 / %62.7 / 0.219 (0.012) | 31 / %64.5 / -0.073 (0.035) / 0.87 | zayıf/karışık |
+| Gerçek yukarı kırılım | ↑ | 755 / %46.9 / 0.056 (0.027) | 284 / %41.9 / -0.085 (-0.006) / 0.86 | zayıf/karışık |
+| Kayan yıldız | ↓ | 237 / %55.7 / -0.173 (-0.028) | 104 / %59.6 / -0.14 (-0.028) / 0.78 | işe yaramıyor |
+| Çekiç | ↑ | 244 / %47.1 / -0.107 (-0.05) | 106 / %23.6 / -0.467 (0.014) / 0.42 | işe yaramıyor |
+
+İsabet: 7 gün sonra fiyat beklenen yönde mi. Ort R: formasyonun kendi stop/hedefiyle işlemin ortalama sonucu (komisyon dahil; R = risk birimi).
+Parantez: aynı stop/hedef mesafesiyle RASTGELE bir günde girseydin. Formasyonun gerçek katkısı = ort R − rastgele. 'Güvenilir' için bu fark hem eğitimde hem testte > 0,1R ve istatistiksel olarak anlamlı olmalı (şans eseri olma ihtimali düşük).
+
+## Bugünün tablosu (ilk 40 coin)
+
+- **EDEN** 0.107 — 🔴 Gerçek aşağı kırılım (05.12, geçmişte zayıf/karışık); 🟢 Trend dönüşü (düşüş yapısı kırıldı) (08.12, geçmişte zayıf/karışık); 🟢 Gerçek yukarı kırılım (09.12, geçmişte zayıf/karışık). Trend: alçalan tepeler/dipler (düşüş), EMA200 üstü. Yıllık aralığın %54'inde (tepeden %-38.8). Destek 0.0727547, 0.0654253 · direnç 0.111845 · alıcı bölgesi 0.0458803
+- **ALLO** 0.1571 — 🔴 Gerçek aşağı kırılım (05.12, geçmişte zayıf/karışık); 🟢 Trend dönüşü (düşüş yapısı kırıldı) (09.12, geçmişte zayıf/karışık). Trend: alçalan tepeler/dipler (düşüş), EMA200 altı. Yıllık aralığın %21'inde (tepeden %-71.9). Destek 0.150725 · direnç 0.266525, 0.276175 · alıcı bölgesi 0.150725
+- **FET** 0.0868 — 🔴 Gerçek aşağı kırılım (05.12, geçmişte zayıf/karışık); 🟢 Çekiç (09.12, geçmişte işe yaramıyor). Trend: alçalan tepeler/dipler (düşüş), EMA200 altı. Yıllık aralığın %4'inde (tepeden %-72.4). Destek yok (fiyat 180 günün tüm hacim bölgelerinin altında) · direnç 0.156578, 0.160639 · alıcı bölgesi 0.0834906
+- **IOTX** 0.004371 — 🔴 Gerçek aşağı kırılım (04.12, geçmişte zayıf/karışık); 🟢 Trend dönüşü (düşüş yapısı kırıldı) (09.12, geçmişte zayıf/karışık). Trend: alçalan tepeler/dipler (düşüş), EMA200 üstü. Yıllık aralığın %35'inde (tepeden %-53.5). Destek 0.00405873, 0.00378785 · direnç - · alıcı bölgesi 0.0033364
+- **STRK** 0.04314 — 🔴 Gerçek aşağı kırılım (02.12, geçmişte zayıf/karışık); 🟢 Gerçek yukarı kırılım (06.12, geçmişte zayıf/karışık); 🔴 Kayan yıldız (07.12, geçmişte işe yaramıyor). Trend: alçalan tepeler/dipler (düşüş), EMA200 altı. Yıllık aralığın %20'inde (tepeden %-65.9). Destek 0.0428186, 0.0341245 · direnç 0.0536864, 0.0580334 · alıcı bölgesi 0.0341245
+- **FF** 0.05287 — 🟢 Çekiç (30.11, geçmişte işe yaramıyor); 🟢 Çekiç (01.12, geçmişte işe yaramıyor); 🔴 Gerçek aşağı kırılım (07.12, geçmişte zayıf/karışık). Trend: alçalan tepeler/dipler (düşüş), EMA200 altı. Yıllık aralığın %5'inde (tepeden %-71.4). Destek 0.0496316 · direnç 0.055447, 0.0612624 · alıcı bölgesi 0.0496316
+- **ALGO** 0.0942 — 🟢 Gerçek yukarı kırılım (04.12, geçmişte zayıf/karışık); 🟢 Gerçek yukarı kırılım (06.12, geçmişte zayıf/karışık). Trend: yükselen tepeler/dipler (yükseliş), EMA200 altı. Yıllık aralığın %32'inde (tepeden %-35.3). Destek yok (fiyat 180 günün tüm hacim bölgelerinin altında) · direnç 0.0947406, 0.100932 · alıcı bölgesi 0.088549
+- **NIL** 0.04012 — 🟢 Yükseliş yutan mum (30.11, geçmişte zayıf/karışık); 🟢 Çekiç (05.12, geçmişte işe yaramıyor); 🔴 Gerçek aşağı kırılım (05.12, geçmişte zayıf/karışık); 🟢 Yükseliş yutan mum (06.12, geçmişte zayıf/karışık). Trend: yatay, EMA200 altı. Yıllık aralığın %10'inde (tepeden %-73.2). Destek 0.0387562, 0.0362104 · direnç 0.0413021, 0.0438479 · alıcı bölgesi 0.0387562
+- **MUUB** 13.8500 — 🟢 Trend dönüşü (düşüş yapısı kırıldı) (03.12, geçmişte zayıf/karışık); 🟢 Trend dönüşü (düşüş yapısı kırıldı) (06.12, geçmişte zayıf/karışık). Trend: yatay, EMA200 altı. Yıllık aralığın %19'inde (tepeden %-65.3). Destek 13.3921, 12.0504 · direnç 14.0629, 14.7338 · alıcı bölgesi 12.0504
+- **ETH** 1,510.15 — 🟢 Çekiç (03.12, geçmişte işe yaramıyor); 🔴 Gerçek aşağı kırılım (05.12, geçmişte zayıf/karışık). Trend: alçalan tepeler/dipler (düşüş), EMA200 altı. Yıllık aralığın %12'inde (tepeden %-56.2). Destek yok (fiyat 180 günün tüm hacim bölgelerinin altında) · direnç 1,650.53, 1,780.87 · alıcı bölgesi 1,455.01
+- **SOL** 62.3600 — 🟢 Çekiç (05.12, geçmişte işe yaramıyor); 🔴 Gerçek aşağı kırılım (05.12, geçmişte zayıf/karışık). Trend: yatay, EMA200 altı. Yıllık aralığın %10'inde (tepeden %-58.1). Destek 60.3589 · direnç 70.9974, 72.5172 · alıcı bölgesi 60.3589
+- **BNB** 457.89 — 🔴 Gerçek aşağı kırılım (05.12, geçmişte zayıf/karışık). Trend: yatay, EMA200 altı. Yıllık aralığın %10'inde (tepeden %-52.3). Destek yok (fiyat 180 günün tüm hacim bölgelerinin altında) · direnç 565.76, 574.33 · alıcı bölgesi 454.35
+- **ENA** 0.1002 — 🔴 Trend dönüşü (yükseliş yapısı kırıldı) (04.12, geçmişte işe yaramıyor); 🔴 Gerçek aşağı kırılım (05.12, geçmişte zayıf/karışık). Trend: yatay, EMA200 altı. Yıllık aralığın %13'inde (tepeden %-66.0). Destek 0.0912375, 0.0865625 · direnç 0.105262, 0.152012 · alıcı bölgesi 0.0818875
+- **DOGE** 0.04937 — 🔴 Trend dönüşü (yükseliş yapısı kırıldı) (04.12, geçmişte işe yaramıyor); 🔴 Gerçek aşağı kırılım (05.12, geçmişte zayıf/karışık). Trend: yatay, EMA200 altı. Yıllık aralığın %6'inde (tepeden %-68.5). Destek yok (fiyat 180 günün tüm hacim bölgelerinin altında) · direnç 0.0703745, 0.0743951 · alıcı bölgesi 0.0489311
+- **PEPE** 3.67e-06 — 🔴 Trend dönüşü (yükseliş yapısı kırıldı) (04.12, geçmişte işe yaramıyor); 🔴 Gerçek aşağı kırılım (05.12, geçmişte zayıf/karışık). Trend: yatay, EMA200 altı. Yıllık aralığın %28'inde (tepeden %-49.4). Destek 3.41594e-06, 2.91281e-06 · direnç 4.06281e-06, 4.85344e-06 · alıcı bölgesi 2.91281e-06
+- **UNI** 3.9380 — 🔴 Gerçek aşağı kırılım (05.12, geçmişte zayıf/karışık). Trend: alçalan tepeler/dipler (düşüş), EMA200 altı. Yıllık aralığın %18'inde (tepeden %-64.0). Destek 3.6138, 3.0840 · direnç 3.9670, 6.7923 · alıcı bölgesi 3.6138
+- **SUI** 0.6003 — 🟢 Çekiç (03.12, geçmişte işe yaramıyor); 🟢 Çekiç (05.12, geçmişte işe yaramıyor); 🔴 Gerçek aşağı kırılım (05.12, geçmişte zayıf/karışık). Trend: alçalan tepeler/dipler (düşüş), EMA200 altı. Yıllık aralığın %6'inde (tepeden %-70.3). Destek yok (fiyat 180 günün tüm hacim bölgelerinin altında) · direnç 0.688876, 0.722072 · alıcı bölgesi 0.589289
+- **TAO** 150.10 — 🔴 Trend dönüşü (yükseliş yapısı kırıldı) (04.12, geçmişte işe yaramıyor); 🟢 Çekiç (05.12, geçmişte işe yaramıyor); 🔴 Gerçek aşağı kırılım (05.12, geçmişte zayıf/karışık). Trend: yatay, EMA200 altı. Yıllık aralığın %7'inde (tepeden %-60.3). Destek yok (fiyat 180 günün tüm hacim bölgelerinin altında) · direnç 194.81, 212.30 · alıcı bölgesi 142.33
+- **LTC** 35.9000 — 🔴 Gerçek aşağı kırılım (05.12, geçmişte zayıf/karışık). Trend: alçalan tepeler/dipler (düşüş), EMA200 altı. Yıllık aralığın %8'inde (tepeden %-58.8). Destek 35.2428 · direnç 42.5545, 43.4684 · alıcı bölgesi 35.2428
+- **LINK** 7.5560 — 🔴 Gerçek aşağı kırılım (05.12, geçmişte zayıf/karışık). Trend: alçalan tepeler/dipler (düşüş), EMA200 altı. Yıllık aralığın %7'inde (tepeden %-52.1). Destek 7.3225 · direnç 8.2516, 8.6232 · alıcı bölgesi 7.3225
+- **ADA** 0.1307 — 🟢 Çekiç (05.12, geçmişte işe yaramıyor); 🔴 Gerçek aşağı kırılım (05.12, geçmişte zayıf/karışık). Trend: alçalan tepeler/dipler (düşüş), EMA200 altı. Yıllık aralığın %5'inde (tepeden %-72.5). Destek yok (fiyat 180 günün tüm hacim bölgelerinin altında) · direnç 0.144442, 0.148025 · alıcı bölgesi 0.126525
+- **AAVE** 92.6100 — 🟢 Yükseliş yutan mum (30.11, geçmişte zayıf/karışık); 🟢 Çekiç (03.12, geçmişte işe yaramıyor); 🟢 Çekiç (05.12, geçmişte işe yaramıyor); 🔴 Gerçek aşağı kırılım (05.12, geçmişte zayıf/karışık). Trend: alçalan tepeler/dipler (düşüş), EMA200 altı. Yıllık aralığın %23'inde (tepeden %-55.3). Destek 91.1291, 88.5568 · direnç 93.7014, 96.2736 · alıcı bölgesi 91.1291
+- **WLD** 0.2098 — 🟢 Çekiç (05.12, geçmişte işe yaramıyor); 🔴 Gerçek aşağı kırılım (05.12, geçmişte zayıf/karışık). Trend: alçalan tepeler/dipler (düşüş), EMA200 altı. Yıllık aralığın %7'inde (tepeden %-71.0). Destek yok (fiyat 180 günün tüm hacim bölgelerinin altında) · direnç 0.383035, 0.394556 · alıcı bölgesi 0.198702
+- **AVAX** 5.7780 — 🔴 Gerçek aşağı kırılım (05.12, geçmişte zayıf/karışık). Trend: alçalan tepeler/dipler (düşüş), EMA200 altı. Yıllık aralığın %7'inde (tepeden %-61.4). Destek yok (fiyat 180 günün tüm hacim bölgelerinin altında) · direnç 6.3870, 6.5330 · alıcı bölgesi 5.6570
+- **HBAR** 0.04884 — 🟢 Ayı tuzağı (sahte aşağı kırılım) (05.12, geçmişte işe yaramıyor). Trend: alçalan tepeler/dipler (düşüş), EMA200 altı. Yıllık aralığın %9'inde (tepeden %-65.6). Destek yok (fiyat 180 günün tüm hacim bölgelerinin altında) · direnç 0.0500506, 0.0519544 · alıcı bölgesi 0.0443394
+- **INJ** 5.2970 — 🟢 Çekiç (30.11, geçmişte işe yaramıyor); 🔴 Gerçek aşağı kırılım (05.12, geçmişte zayıf/karışık). Trend: alçalan tepeler/dipler (düşüş), EMA200 altı. Yıllık aralığın %39'inde (tepeden %-43.8). Destek 5.2651, 4.9239 · direnç 7.6539, 7.8814 · alıcı bölgesi 4.9239
+- **UMA** 0.194 — 🟢 Yükseliş yutan mum (30.11, geçmişte zayıf/karışık); 🟢 Ayı tuzağı (sahte aşağı kırılım) (30.11, geçmişte işe yaramıyor); 🔴 Gerçek aşağı kırılım (05.12, geçmişte zayıf/karışık). Trend: alçalan tepeler/dipler (düşüş), EMA200 altı. Yıllık aralığın %3'inde (tepeden %-77.3). Destek yok (fiyat 180 günün tüm hacim bölgelerinin altında) · direnç 0.368896, 0.382312 · alıcı bölgesi 0.181063
+- **BTC** 50,433.05 — 🔴 Gerçek aşağı kırılım (04.12, geçmişte zayıf/karışık). Trend: alçalan tepeler/dipler (düşüş), EMA200 altı. Yıllık aralığın %16'inde (tepeden %-48.5). Destek 47,138.25 · direnç 59,749.01, 63,629.24 · alıcı bölgesi 47,138.25
+- **XRP** 0.8153 — 🔴 Gerçek aşağı kırılım (04.12, geçmişte zayıf/karışık). Trend: alçalan tepeler/dipler (düşüş), EMA200 altı. Yıllık aralığın %9'inde (tepeden %-66.3). Destek yok (fiyat 180 günün tüm hacim bölgelerinin altında) · direnç 1.0742, 1.3596 · alıcı bölgesi 0.744894
+- **TRX** 0.2717 — 🔴 Gerçek aşağı kırılım (30.11, geçmişte zayıf/karışık); 🔴 Gerçek aşağı kırılım (04.12, geçmişte zayıf/karışık). Trend: alçalan tepeler/dipler (düşüş), EMA200 altı. Yıllık aralığın %14'inde (tepeden %-28.0). Destek yok (fiyat 180 günün tüm hacim bölgelerinin altında) · direnç 0.327072, 0.329395 · alıcı bölgesi 0.271322
+- **SOXSB** 45.8200 — 🔴 İkili tepe (03.12, geçmişte zayıf/karışık); 🟢 Ayı tuzağı (sahte aşağı kırılım) (04.12, geçmişte işe yaramıyor). Trend: alçalan tepeler/dipler (düşüş), EMA200 altı. Yıllık aralığın %30'inde (tepeden %-46.3). Destek 45.6463, 44.4638 · direnç 49.1938, 50.3762 · alıcı bölgesi 45.6463
+- **KORUB** 7.9100 — 🟢 Trend dönüşü (düşüş yapısı kırıldı) (30.11, geçmişte zayıf/karışık); 🔴 Boğa tuzağı (sahte yukarı kırılım) (04.12, geçmişte zayıf/karışık). Trend: yükselen tepeler/dipler (yükseliş), EMA200 altı. Yıllık aralığın %16'inde (tepeden %-69.3). Destek 7.7413, 7.2971 · direnç - · alıcı bölgesi 7.7413
+- **XLM** 0.123 — 🟢 Yükseliş yutan mum (30.11, geçmişte zayıf/karışık); 🔴 Gerçek aşağı kırılım (04.12, geçmişte zayıf/karışık). Trend: alçalan tepeler/dipler (düşüş), EMA200 altı. Yıllık aralığın %13'inde (tepeden %-59.0). Destek yok (fiyat 180 günün tüm hacim bölgelerinin altında) · direnç 0.178547, 0.181811 · alıcı bölgesi 0.11652
+- **ZEC** 795.24 — 🟢 Trend dönüşü (düşüş yapısı kırıldı) (03.12, geçmişte zayıf/karışık). Trend: yükselen tepeler/dipler (yükseliş), EMA200 altı. Yıllık aralığın %40'inde (tepeden %-53.2). Destek 520.42, 492.71 · direnç 797.50, 825.21 · alıcı bölgesi 465.01
+- **HYPE** 64.3800 — 🟢 Çekiç (03.12, geçmişte işe yaramıyor). Trend: yatay, EMA200 altı. Yıllık aralığın %22'inde (tepeden %-34.1). Destek 63.1702, 62.2723 · direnç 78.4348, 88.3119 · alıcı bölgesi 63.1702
+- **APE** 0.0484 — 🟢 Yükseliş yutan mum (30.11, geçmişte zayıf/karışık); 🔴 Gerçek aşağı kırılım (03.12, geçmişte zayıf/karışık). Trend: alçalan tepeler/dipler (düşüş), EMA200 altı. Yıllık aralığın %6'inde (tepeden %-82.6). Destek 0.0472687, 0.0439646 · direnç 0.0604854, 0.14309 · alıcı bölgesi 0.0439646
+
+Simülasyon/araştırmadır, yatırım tavsiyesi değildir.

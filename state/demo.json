@@ -10861,11 +10861,15 @@
   [
    1796932592726,
    4684.19
+  ],
+  [
+   1796933492531,
+   4684.19
   ]
  ],
  "errors": [],
  "halted": false,
  "equity": 4684.19,
  "pending": {},
- "no_edge_note": false
+ "no_edge_note": true
 }
